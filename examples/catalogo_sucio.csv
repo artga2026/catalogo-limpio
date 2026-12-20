@@ -1,0 +1,8 @@
+Código;Producto;Precio;Existencias
+ A001 ; Mate de calabaza ; € 12,5 ; 10
+A002;Bombilla de acero;9,99;25
+A003;Yerba mate 1kg;1.234,56;3
+A001;Mate repetido;15,00;2
+A004;Termo 1L;gratis;8
+A005;;4,20;-2
+A006;Azúcar 1kg;;40
